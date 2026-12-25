@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade / Privacy Policy — Mundo Por Quê Studio</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./logo.png" alt="Mascote Bip — Mundo Por Quê Studio" />
+        <div>
+          <p class="brand-title">Mundo Por Quê Studio</p>
+          <p class="brand-sub">Política de Privacidade / Privacy Policy</p>
+        </div>
+      </a>
+      <nav>
+        <a href="./index.html">Início / Home</a>
+        <a class="active" href="./privacy.html">Política de Privacidade / Privacy Policy</a>
+        <a href="./terms.html">Termos de Uso / Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <h1>Política de Privacidade / Privacy Policy</h1>
+      <p class="muted">Última atualização / Last updated: 25 de dezembro de 2026 • Aplicativo: <strong>Mundo Por Quê Studio</strong></p>
+
+      <div class="callout">
+        <strong>YouTube API Services Notice:</strong> Este aplicativo utiliza os <strong>YouTube API Services</strong>. O uso de dados recebidos das APIs do Google segue integralmente a
+        <a href="https://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidade do Google (Google Privacy Policy)</a>
+        e os
+        <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">Termos de Serviço do YouTube (YouTube Terms of Service)</a>.
+      </div>
+
+      <h2>1. Quem somos e finalidade do aplicativo (Purpose &amp; Scope)</h2>
+      <p>
+        O <strong>Mundo Por Quê Studio</strong> é um aplicativo desktop/local de uso exclusivo do criador titular do canal <strong>Mundo Por Quê?</strong> (<code>@mundoporquekids</code>). Ele não é um serviço aberto ao público geral, não possui cadastro de terceiros e não coleta dados de espectadores ou crianças.
+      </p>
+      <p class="muted">
+        <em>English:</em> Mundo Por Quê Studio is a private, local creator tool used exclusively by the adult owner of the <strong>Mundo Por Quê?</strong> channel (<code>@mundoporquekids</code>). It is not offered to the general public and does not collect data from viewers or children.
+      </p>
+
+      <h2>2. Quais dados de API acessamos e utilizamos (Data Accessed &amp; Used)</h2>
+      <p>Somente após autenticação explícita via OAuth 2.0 pelo próprio titular do canal, o aplicativo acessa:</p>
+      <ul>
+        <li>
+          <strong>YouTube Data API v3</strong> (escopos <code>youtube.upload</code> e <code>youtube.readonly</code>):
+          identificação básica do canal (nome, ID e estatísticas públicas), envio de arquivos de vídeo, metadados (título, descrição, tags, categoria, marcação <code>selfDeclaredMadeForKids</code>) e miniatura personalizada.
+        </li>
+        <li>
+          <strong>YouTube Analytics API</strong> (escopos <code>yt-analytics.readonly</code> e <code>yt-analytics-monetary.readonly</code>):
+          métricas de desempenho do próprio canal autorizado (visualizações, tempo de exibição, inscritos líquidos, curtidas, retenção e receita estimada/RPM) exibidas exclusivamente no painel local do criador.
+        </li>
+        <li>
+          <strong>TikTok API — Login Kit &amp; Content Posting API</strong> (escopos <code>user.info.basic</code>, <code>video.upload</code> e <code>video.publish</code>):
+          identificador básico (<code>open_id</code>), nome de exibição/avatar do criador autorizado (<code>creator_info/query</code>), envio de vídeos do próprio canal e consulta do status de processamento da publicação.
+        </li>
+      </ul>
+
+      <h2>3. Armazenamento, Retenção e Não Compartilhamento (Storage, Retention &amp; Sharing)</h2>
+      <ul>
+        <li><strong>Armazenamento 100% local:</strong> os tokens OAuth e o histórico de publicações são gravados exclusivamente na máquina local do criador (<code>data/tokens.json</code> e <code>data/historico.json</code>). Nenhum servidor externo de terceiros recebe ou armazena essas credenciais.</li>
+        <li><strong>Sem venda ou compartilhamento:</strong> o aplicativo <strong>nunca vende, aluga, transfere ou compartilha</strong> dados de API do Google/YouTube ou do TikTok com terceiros, anunciantes ou corretores de dados.</li>
+        <li><strong>Sem uso para treinamento de IA:</strong> dados obtidos via YouTube API Services ou TikTok API nunca são usados para treinar modelos de inteligência artificial ou aprendizado de máquina.</li>
+        <li><strong>Sem cookies de rastreamento:</strong> o painel local não utiliza cookies de publicidade, rastreadores de terceiros ou telemetria externa.</li>
+        <li><strong>Atualização e retenção de dados da API:</strong> métricas consultadas das APIs são exibidas sob demanda e não permanecem armazenadas além do necessário para operação local (sendo atualizadas diretamente nas APIs oficiais e nunca retidas por mais de 30 dias em cache).</li>
+      </ul>
+
+      <h2>4. Como revogar o acesso e excluir todos os dados (Revocation &amp; Data Deletion)</h2>
+      <p>O titular da conta pode revogar o acesso e apagar os dados armazenados localmente a qualquer momento:</p>
+      <ul>
+        <li><strong>Revogação no Google / YouTube:</strong> acesse a página oficial de configurações de segurança do Google em <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener noreferrer">https://security.google.com/settings/security/permissions</a> e remova o acesso do aplicativo <em>Mundo Por Quê Studio</em>.</li>
+        <li><strong>Revogação no TikTok:</strong> no app TikTok, acesse <em>Configurações e privacidade → Segurança e permissões → Permissões de aplicativos e serviços</em> e revogue o acesso.</li>
+        <li><strong>Exclusão local imediata:</strong> clique no botão <strong>Desconectar</strong> na aba <em>Contas &amp; Pastas</em> do painel local (que apaga imediatamente os tokens locais em <code>data/tokens.json</code>) ou remova os arquivos da pasta <code>data/</code>.</li>
+      </ul>
+
+      <h2>5. Privacidade Infantil (COPPA / Children's Privacy)</h2>
+      <p>
+        Embora os vídeos produzidos pelo canal sejam voltados ao público infantil e familiar, o <strong>Mundo Por Quê Studio</strong> é operado exclusivamente pelo criador adulto. O aplicativo não coleta, armazena ou processa dados pessoais de crianças menores de 13 anos.
+      </p>
+
+      <h2>6. Contato (Contact Information)</h2>
+      <p>
+        Para dúvidas, solicitações de exclusão ou questões de privacidade e conformidade:<br />
+        <strong>Responsável:</strong> Wellington Lacerda — Mundo Por Quê Studio<br />
+        <strong>E-mail:</strong> <a href="mailto:contato.paperarte@gmail.com">contato.paperarte@gmail.com</a>
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div>© 2026 Mundo Por Quê Studio • <a href="mailto:contato.paperarte@gmail.com">contato.paperarte@gmail.com</a></div>
+      <div class="footer-links">
+        <a href="./index.html">Início / Home</a>
+        <a href="./terms.html">Termos de Uso / Terms of Service</a>
+        <a href="https://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+        <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
